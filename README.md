@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="public/brand/avatar.jpg" alt="Wakil Ahmed Anam" width="96" height="96" style="border-radius:50%" />
+<img src="public/brand/logo.webp" alt="You B Tech logo" width="96" height="96" style="border-radius:50%" />
 
-# Wakil Ahmed Anam — Portfolio
+# Brajendra (BKC) Portfolio
 
-**Full-Stack Web & Software Developer · Network Engineer (MTCNA, MTCRE)** from Dhaka, Bangladesh. Built with React 19, Vite, Liquid Glass, and Framer Motion.
+**The whole website is an iPhone.** Lock screen, home screen widgets, Focus settings, folders, reels, notifications and iMessage, in Liquid Glass.
 
 ![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -20,7 +20,7 @@
 
 ## About
 
-Portfolio of **Wakil Ahmed Anam**, AI Engineer & Full-Stack Developer from Dhaka, Bangladesh. He builds AI-powered document intelligence systems, web apps, and networking solutions. Certified MikroTik (MTCNA, MTCRE) & Cisco Networking.
+Portfolio of **Brajendra**, 19+, a developer, YouTuber and tech creator from Madhya Pradesh, India. He builds apps and teaches tech on the **You B Tech** channel (7.3M+ views).
 
 ## Languages and tools
 
@@ -92,6 +92,14 @@ Portfolio of **Wakil Ahmed Anam**, AI Engineer & Full-Stack Developer from Dhaka
   <img src="docs/screenshots/mobile-contact.webp" width="23%" alt="Contact" />
 </p>
 
+## Care Guide Project
+
+AI-powered Document Intelligence System — invoice extraction, OCR, cross-verification, and a React dashboard.
+
+| Home screen | Projects |
+| --- | --- |
+| ![Home](public/careguide-screenshot.jpg) | ![Projects](public/careguide-screenshot.jpg) |
+
 ## Features
 
 - **Lock screen hero** with a live clock, a notification and swipe up to unlock.
@@ -140,8 +148,8 @@ npm run preview   # serve the production build locally
 
 ## Links
 
-[![GitHub](https://img.shields.io/badge/GitHub-Wakil-Ahmed-Anam-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wakil-Ahmed-Anam)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wakil_Ahmed_Anam-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wakil-ahmed-anam-46ab1b285)
-[![Email](https://img.shields.io/badge/Email-wakilahmedanam@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wakilahmedanam@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-wakilahmedanam-1877f2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/wakilahmedanam)
-[![Live Site](https://img.shields.io/badge/Live-wakilahmedanam.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://wakilahmedanam.netlify.app/)
+[![YouTube](https://img.shields.io/badge/YouTube-You_B_Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@You_B_Tech)
+[![GitHub](https://img.shields.io/badge/GitHub-YouBTech01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YouBTech01)
+[![Instagram](https://img.shields.io/badge/Instagram-youbtech__code-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/youbtech_code)
+[![Telegram](https://img.shields.io/badge/Telegram-YouBTech-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YouBTech)
+[![Website](https://img.shields.io/badge/Website-ybtshop.com-0A84FF?style=for-the-badge&logo=safari&logoColor=white)](https://ybtshop.com)

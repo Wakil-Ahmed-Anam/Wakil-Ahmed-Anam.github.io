@@ -265,9 +265,9 @@ export function LockScreen() {
           </motion.a>
 
           <motion.a
-            href={links.instagram}
+            href={links.linkedin}
             className="round-btn"
-            aria-label="Instagram"
+            aria-label="LinkedIn"
             data-sfx="shutter"
             {...ext}
             initial={{ opacity: 0, x: 24 }}
@@ -275,7 +275,7 @@ export function LockScreen() {
             transition={{ ...smooth, delay: 1 }}
             whileTap={{ scale: 0.88 }}
           >
-            <Icon name="simple-icons:instagram" size={22} />
+            <Icon name="simple-icons:linkedin" size={22} />
           </motion.a>
         </div>
         </motion.div>

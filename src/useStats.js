@@ -4,10 +4,8 @@ import { useSyncExternalStore } from 'react'
 //  - one view is counted per browser session
 //  - a visitor can like once, and tap again to take the like back
 // Counts are cached in localStorage, so the footer never shows empty, even if the API is slow.
-const API =
-  typeof window !== 'undefined' && window.location.hostname.includes('github.io')
-    ? 'https://you-b-tech-portfolio-eaefa6f2.netlify.app/api/stats'
-    : '/api/stats'
+const API = '/api/stats'
+const IS_STATIC = typeof window !== 'undefined' && window.location.hostname.includes('github.io')
 const CACHE = 'stats-cache'
 const LIKED = 'stats-liked'
 const VIEWED = 'stats-viewed'
@@ -57,6 +55,15 @@ export function startStats() {
   if (started) return
   started = true
   const first = read(sessionStorage, VIEWED) !== '1'
+  if (IS_STATIC) {
+    if (first) {
+      write(sessionStorage, VIEWED, '1')
+      set({ views: (state.views || 0) + 1, ready: true })
+    } else {
+      set({ ready: true })
+    }
+    return
+  }
   // the first load of a session counts a view; later loads just read the numbers
   call(first ? 'view' : null)
     .then((d) => {
@@ -79,6 +86,10 @@ export async function toggleLike() {
   // instant feedback first, then the real number from the database
   set({ liked: liking, likes: Math.max(0, state.likes + (liking ? 1 : -1)) })
   write(localStorage, LIKED, liking ? '1' : '0')
+  if (IS_STATIC) {
+    busy = false
+    return
+  }
   try {
     const d = await call(liking ? 'like' : 'unlike')
     set({ views: d.views, likes: d.likes })

@@ -54,7 +54,7 @@ export function MapWidget() {
           <text x="278" y="74" className="m-label" textAnchor="middle">
             Uttara
           </text>
-          <text x="308" y="156" className="m-label" textAnchor="middle">
+          <text x="322" y="166" className="m-label" textAnchor="middle">
             Gulshan
           </text>
           <text x="206" y="228" className="m-label" textAnchor="middle">

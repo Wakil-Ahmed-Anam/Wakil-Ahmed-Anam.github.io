@@ -4,13 +4,15 @@ import { links } from '../data.js'
 
 const W = 500
 const H = 360
-const pin = [248, 172] // Dhaka
+const pin = [210, 144] // Mirpur-12, Dhaka
 
-// Stylized Bangladesh map outline so the camera zooms into Dhaka & Barishal
-const bangladeshPath =
-  'M 185 38 L 222 44 L 245 78 L 285 88 L 328 118 L 320 158 L 348 188 L 345 256 L 372 308 L 350 326 L 325 278 L 298 258 L 274 282 L 242 290 L 210 282 L 188 260 L 166 226 L 154 182 L 168 136 L 152 94 L 168 58 Z'
+// Stylized Dhaka Metropolitan area & rivers (Turag on the west, Buriganga on the south, Balu on the east)
+const dhakaCityPath =
+  'M 192 52 L 268 48 L 310 92 L 326 154 L 318 228 L 288 274 L 228 286 L 182 252 L 166 196 L 176 118 Z'
+const turagRiver = 'M 148 24 Q 168 106 156 178 T 182 276 T 258 340'
+const baluRiver = 'M 332 30 Q 348 118 336 198 T 302 316'
 
-// An Apple Maps style card: the camera flies in on Dhaka, Bangladesh, its outline traces itself,
+// An Apple Maps style card: the camera flies in on Mirpur-12, Dhaka, its outline traces itself,
 // and a pin drops with a ripple.
 export function MapWidget() {
   return (
@@ -23,13 +25,17 @@ export function MapWidget() {
         viewport={{ once: false, amount: 'some' }}
         transition={{ duration: 2.4, ease: [0.22, 1, 0.36, 1] }}
       >
-        <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of Dhaka, Bangladesh">
+        <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of Mirpur-12, Dhaka, Bangladesh">
           <rect width={W} height={H} className="m-sea" />
-          {/* subtle surrounding landmass */}
-          <path d="M 0 0 H 500 V 295 Q 400 280 355 325 L 340 360 H 0 Z" className="m-land" opacity="0.45" />
+          {/* Surrounding Dhaka districts landmass */}
+          <rect x="0" y="0" width={W} height={H} className="m-land" opacity="0.35" />
+
+          {/* Turag, Buriganga & Balu river curves */}
+          <path d={turagRiver} fill="none" stroke="rgba(10,132,255,0.28)" strokeWidth="10" strokeLinecap="round" />
+          <path d={baluRiver} fill="none" stroke="rgba(10,132,255,0.24)" strokeWidth="8" strokeLinecap="round" />
 
           <sm.path
-            d={bangladeshPath}
+            d={dhakaCityPath}
             className="m-mp-fill"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -37,7 +43,7 @@ export function MapWidget() {
             transition={{ delay: 1.0, duration: 1 }}
           />
           <sm.path
-            d={bangladeshPath}
+            d={dhakaCityPath}
             className="m-mp-line"
             initial={{ pathLength: 0 }}
             whileInView={{ pathLength: 1 }}
@@ -45,20 +51,20 @@ export function MapWidget() {
             transition={{ delay: 0.4, duration: 2.1, ease: 'easeInOut' }}
           />
 
-          <text x="235" y="108" className="m-label" textAnchor="middle">
-            Rajshahi
+          <text x="278" y="74" className="m-label" textAnchor="middle">
+            Uttara
           </text>
-          <text x="305" y="128" className="m-label" textAnchor="middle">
-            Sylhet
+          <text x="308" y="156" className="m-label" textAnchor="middle">
+            Gulshan
           </text>
-          <text x="242" y="254" className="m-label" textAnchor="middle">
-            Barishal
+          <text x="206" y="228" className="m-label" textAnchor="middle">
+            Dhanmondi
           </text>
-          <text x="334" y="242" className="m-label" textAnchor="middle">
-            Chattogram
+          <text x="282" y="262" className="m-label" textAnchor="middle">
+            Motijheel
           </text>
-          <text x={pin[0]} y={pin[1] + 44} className="m-label m-label-main" textAnchor="middle">
-            Dhaka
+          <text x={pin[0]} y={pin[1] + 24} className="m-label m-label-main" textAnchor="middle">
+            Mirpur-12
           </text>
 
           <g transform={`translate(${pin[0]} ${pin[1]})`}>
@@ -109,8 +115,8 @@ export function MapWidget() {
         transition={{ type: 'spring', stiffness: 200, damping: 20, delay: 2.4 }}
       >
         <span>
-          <b>Mirpur-12, Dhaka</b>
-          <small>Bangladesh</small>
+          <b>Dhaka</b>
+          <small>Mirpur-12 · Bangladesh</small>
         </span>
         <a href={links.maps} className="directions" target="_blank" rel="noopener noreferrer">
           <Icon name="solar:compass-linear" size={16} /> Open

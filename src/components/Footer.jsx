@@ -86,7 +86,7 @@ export function Footer() {
       <div className="card foot-card">
         <div className="foot-brand">
           <span className="foot-logo">
-            <img src={`${import.meta.env.BASE_URL}favicon.svg`} width="64" height="64" alt="" decoding="async" loading="lazy" />
+            <img src={`${import.meta.env.BASE_URL}brand/avatar.jpg`} width="64" height="64" alt="Wakil Ahmed Anam" decoding="async" loading="lazy" />
           </span>
           <div>
             <b>

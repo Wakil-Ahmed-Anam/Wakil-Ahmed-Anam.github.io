@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wakil Ahmed Anam: Web &amp; Software Developer · Network Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Wakil Ahmed Anam: Full-Stack Web & Software Developer and Network Engineer (MTCNA, MTCRE) from Dhaka, Bangladesh."
+    />
+    <meta name="author" content="Wakil Ahmed Anam" />
+    <meta name="theme-color" content="#eaf4fb" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./favicon.svg" />
+    <!-- when added to the home screen the site opens full screen, with no browser bars -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Wakil" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <script>
+      // Every visit and refresh starts at the lock-screen hero, never at a restored scroll position
+      try {
+        history.scrollRestoration = 'manual'
+        if (location.hash) history.replaceState(null, '', location.pathname + location.search)
+        scrollTo(0, 0)
+        addEventListener('pageshow', function (e) {
+          if (e.persisted) scrollTo(0, 0)
+        })
+      } catch (e) {}
+    </script>
+    <script>
+      try {
+        var t = localStorage.getItem('theme')
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = t
+      } catch (e) {}
+    </script>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Wakil Ahmed Anam" />
+    <meta property="og:title" content="Wakil Ahmed Anam: Web &amp; Software Developer · Network Engineer" />
+    <meta
+      property="og:description"
+      content="Full-Stack Web & Software Developer and Network Engineer (MTCNA, MTCRE). Explore projects, skills, and credentials."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Wakil Ahmed Anam",
+        "jobTitle": "Web & Software Developer, Network Engineer",
+        "description": "Full-Stack Web & Software Developer and Network Engineer from Dhaka, Bangladesh.",
+        "sameAs": [
+          "https://github.com/Wakil-Ahmed-Anam",
+          "https://www.linkedin.com/in/wakil-ahmed-anam-46ab1b285",
+          "https://facebook.com/wakilahmedanam"
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-DOa00gff.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DMhCuxjS.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This site needs JavaScript. Find Wakil Ahmed Anam on GitHub: https://github.com/Wakil-Ahmed-Anam</noscript>
+  </body>
+</html>
